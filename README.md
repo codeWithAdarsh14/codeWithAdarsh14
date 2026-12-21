@@ -15,15 +15,74 @@
 
 ## $\color{#38BDF8}{\textsf{ABOUT ME}}$
 
-### I'm a Computer Science student passionate about building practical software, solving problems, and exploring modern technologies.
+<h2 align="center">I turn curiosity into code, and ideas into working software.</h2>
 
-| Area | Focus |
-| :--- | :--- |
-| `EDUCATION` | B.Tech Computer Science &amp; Engineering student |
-| `BUILDING` | Full-stack and backend development |
-| `EXPLORING` | DevOps, cloud technologies and system design |
-| `LEARNING` | Generative AI, LLMs and emerging AI technologies |
-| `GOAL` | Turning ideas into useful applications |
+<h3 align="center">I'm a Computer Science student passionate about building practical software, solving problems, and exploring modern technologies.</h3>
+
+<br>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+### $\color{#38BDF8}{\textsf{01 / BUILDING}}$
+
+**Full-stack and backend applications**
+
+From clean interfaces to APIs and databases, I enjoy connecting every layer into a product people can use.
+
+`React` `Node.js` `Express.js` `MongoDB`
+
+</td>
+<td width="50%" valign="top">
+
+### $\color{#38BDF8}{\textsf{02 / EXPLORING}}$
+
+**Gen AI, LLMs and System Design**
+
+Discovering how intelligent features are built, and how software is structured to stay reliable as it grows.
+
+`Generative AI` `LLMs` `System Design`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### $\color{#38BDF8}{\textsf{03 / SOLVING}}$
+
+**Problems, one step at a time**
+
+I like breaking a challenge into smaller parts, reasoning through them and improving the solution.
+
+`Java` `Python` `JavaScript`
+
+</td>
+<td width="50%" valign="top">
+
+### $\color{#38BDF8}{\textsf{04 / AIMING}}$
+
+**Useful, real-world software**
+
+My goal is to grow as a Full Stack AI Developer who turns ideas into applications that matter.
+
+`Build` `Learn` `Iterate`
+
+</td>
+</tr>
+</table>
+
+<h3 align="center">How I Turn an Idea Into Software</h3>
+
+```mermaid
+flowchart LR
+    A([IDEA]) ==> B([DESIGN])
+    B ==> C([BUILD])
+    C ==> D([IMPROVE])
+    D -.-> A
+    classDef node fill:#0F172A,stroke:#38BDF8,stroke-width:2px,color:#FFFFFF
+    class A,B,C,D node
+```
 
 <br>
 
@@ -170,18 +229,6 @@ Development and operations information is often spread across separate tools. De
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=codeWithAdarsh14&background=0D1117&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=CBD5E1&dates=CBD5E1&stroke=1E293B&card_width=500" width="500" alt="GitHub contribution streak">
-</p>
-
-<br>
-
-## $\color{#38BDF8}{\textsf{CONTRIBUTION ACTIVITY}}$
-
-<p align="center">
-  <img src="https://github-activity-graph.luckylinux.dev/graph?username=codeWithAdarsh14&bg_color=0D1117&color=CBD5E1&line=38BDF8&point=38BDF8&area=true&area_color=38BDF8&hide_border=true" width="100%" alt="Contribution activity graph">
-</p>
-
-<p align="center">
-  <a href="https://github.com/codeWithAdarsh14">View contribution activity on GitHub</a>
 </p>
 
 <br>

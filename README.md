@@ -1,145 +1,139 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=3000&pause=1000&color=22C55E&center=true&vCenter=true&width=850&height=80&lines=Hey%2C+I'm+Adarsh+Singh+%F0%9F%91%8B;Computer+Science+Student;Full-Stack+Development;Turning+Ideas+Into+Code" alt="Animated introduction" />
+# Hi, I'm Adarsh Singh
 
-### `B.Tech CSE` · GLA University · Class of 2028
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Adarsh+Singh;Full+Stack+AI+Developer;Turning+Ideas+Into+Code;Exploring+Gen+AI+%26+LLMs&deleteSpeed=45" />
+</a>
 
-**Software Development · Full-Stack Engineering · Problem Solving**
+**B.Tech Computer Science & Engineering | GLA University | 2028**
 
-Building practical applications, learning deeply, and improving through hands-on projects.
+Software Development · Full-Stack Engineering · Problem Solving
 
-<a href="https://www.linkedin.com/in/adarsh-singh-146172309/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/codeWithAdarsh14"><img src="https://img.shields.io/badge/GitHub-Follow-24292e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://leetcode.com/u/Adarshx_4232/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+[![GitHub](https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codeWithAdarsh14)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/adarsh-singh-146172309/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-0B1020?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Adarshx_4232/)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 01 / ABOUT ME
 
-I'm a Computer Science student at GLA University interested in software engineering, backend development, and building useful applications. I enjoy solving programming problems and exploring technologies through practical projects.
+I'm a Computer Science student passionate about building practical software, solving problems, and exploring modern technologies.
 
-- 🎓 Pursuing B.Tech in Computer Science and Engineering (2024–2028).
-- 💻 Working with Java, Python, JavaScript, and SQL.
-- 🌐 Exploring full-stack development with the MERN stack.
-- ☁️ Learning Salesforce development, Docker, containers, and Kubernetes.
-- 🤖 Planning to explore Generative AI, LLMs, and RAG through structured learning and projects.
+- 🎓 B.Tech Computer Science & Engineering student.
+- 💻 Interested in full-stack and backend development.
+- ⚙️ Exploring DevOps, cloud technologies and system design.
+- 🤖 Learning Generative AI, LLMs and emerging AI technologies.
+- 🚀 Focused on turning ideas into useful applications.
 
-## 🛠️ Tech Stack
+## 02 / TECH STACK
 
-### 💻 Programming Languages
+**Languages**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,js" alt="Java, Python, JavaScript" />
-</p>
-<p align="center">
-  <strong>Java</strong> &nbsp;·&nbsp; <strong>Python</strong> &nbsp;·&nbsp; <strong>JavaScript</strong>
-</p>
+![Java](https://img.shields.io/badge/Java-0B1020?style=flat-square&logo=openjdk&logoColor=38BDF8)
+![Python](https://img.shields.io/badge/Python-0B1020?style=flat-square&logo=python)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B1020?style=flat-square&logo=javascript)
 
-### 🎨 Frontend Development
+**Frontend**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,redux" alt="HTML, CSS, React, Next.js, Redux Toolkit" />
-</p>
-<p align="center">
-  <strong>HTML5</strong> &nbsp;·&nbsp; <strong>CSS3</strong> &nbsp;·&nbsp; <strong>React</strong> &nbsp;·&nbsp; <strong>Next.js</strong> &nbsp;·&nbsp; <strong>Redux Toolkit</strong>
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-0B1020?style=flat-square&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-0B1020?style=flat-square&logo=css3)
+![React](https://img.shields.io/badge/React-0B1020?style=flat-square&logo=react)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-0B1020?style=flat-square&logo=redux)
 
-### ⚙️ Backend & Templating
+**Backend & Databases**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,ejs" alt="Node.js, Express.js, EJS" />
-</p>
-<p align="center">
-  <strong>Node.js</strong> &nbsp;·&nbsp; <strong>Express.js</strong> &nbsp;·&nbsp; <strong>EJS (Embedded JavaScript)</strong>
-</p>
+![Node.js](https://img.shields.io/badge/Node.js-0B1020?style=flat-square&logo=nodedotjs)
+![Express.js](https://img.shields.io/badge/Express.js-0B1020?style=flat-square&logo=express)
+![MongoDB](https://img.shields.io/badge/MongoDB-0B1020?style=flat-square&logo=mongodb)
+![MySQL](https://img.shields.io/badge/MySQL-0B1020?style=flat-square&logo=mysql)
 
-### 🗄️ Databases
+**Tools & Technologies**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB, MySQL" />
-</p>
-<p align="center">
-  <strong>MongoDB</strong> &nbsp;·&nbsp; <strong>MySQL</strong> &nbsp;·&nbsp; <strong>SQL</strong>
-</p>
+![Git](https://img.shields.io/badge/Git-0B1020?style=flat-square&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-0B1020?style=flat-square&logo=github)
+![Docker](https://img.shields.io/badge/Docker-0B1020?style=flat-square&logo=docker)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0B1020?style=flat-square&logo=kubernetes)
 
-### ☁️ Tools & DevOps
+## 03 / FEATURED PROJECTS
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes" alt="Git, GitHub, Docker, Kubernetes" />
-</p>
-<p align="center">
-  <strong>Git</strong> &nbsp;·&nbsp; <strong>GitHub</strong> &nbsp;·&nbsp; <strong>Docker</strong> &nbsp;·&nbsp; <strong>Kubernetes</strong>
-</p>
+### ◈ DevOpsHub
 
-### ☁️ Salesforce Development
+**A centralized DevOps management and monitoring platform.**
 
-<p align="center">
-  <strong>Apex</strong> &nbsp;·&nbsp; <strong>SOQL</strong> &nbsp;·&nbsp; <strong>Lightning Web Components (LWC)</strong>
-</p>
-<p align="center">
-  <em>Currently learning through the Student Placement Tracker project.</em>
-</p>
+Building a platform to bring development workflows, service health, deployment visibility and operational insights into one place.
 
-## 🚀 Featured Projects
+**Development roadmap**
 
-### 01 / Student Placement Tracker
+- Centralized dashboard and service health monitoring.
+- Project and environment management.
+- CI/CD pipeline and deployment visibility.
+- Infrastructure and application monitoring.
+- Logs, operational alerts and notifications.
+- Authentication, access control and activity history.
 
-A Salesforce-based placement management system for managing student profiles, company information, applications, and interviews.
+**Status:** In Development
 
-**Key Features**
-- Custom Salesforce objects and relationships.
-- Automated CGPA-based application eligibility evaluation.
-- Interview tracking and placement-status management.
-- Lightning Web Component dashboard with record counts and status analytics.
-
-**Technologies:** Salesforce, Apex, SOQL, Lightning Web Components.
-
-[**Explore the repository →**](https://github.com/codeWithAdarsh14/Student-Placement-Tracker)
-
-### 02 / Other Web Development Projects
-
-Explore my pinned repositories for my existing web development and backend projects.
-
-[**Browse all repositories →**](https://github.com/codeWithAdarsh14?tab=repositories)
-
-## 🔭 Upcoming Project
-
-### UrbanPulse — Real-Time Urban Activity Mapping
-
-UrbanPulse is a planned, location-aware, community-driven platform for discovering, reporting, and verifying nearby urban activities and problems, such as traffic congestion, waterlogging, road damage, and local events.
-
-**Planned Features**
-- Location-based discovery through interactive maps.
-- Community reporting and confirmation of local events.
-- Geospatial queries to find nearby activities.
-- Real-time updates using Socket.IO.
-- Event confidence scoring based on confirmations, recency, and evidence.
-
-**Planned Technologies:** React.js, Node.js, Express.js, MongoDB, Leaflet, Socket.IO, and geospatial queries.
-
-<sub>Project currently in the planning stage.</sub>
-
-## 📚 Currently Learning & Exploring
-
-- **Salesforce:** Understanding architecture, Apex, SOQL, and Lightning Web Components in depth.
-- **DevOps:** Learning containers, Docker, and Kubernetes.
-- **Generative AI:** Planning to explore LLMs, RAG, and related concepts through structured learning.
-- **Software Engineering:** Improving DSA, code quality, testing, and project documentation.
+[![Repository](https://img.shields.io/badge/Explore_Repository-0B1020?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/codeWithAdarsh14/DevopsHub)
 
 ---
 
-## 🤝 Let's Connect
+### ◈ UrbanPulse
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/adarsh-singh-146172309/"><img src="https://img.shields.io/badge/LinkedIn-Adarsh%20Singh-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/codeWithAdarsh14"><img src="https://img.shields.io/badge/GitHub-codeWithAdarsh14-24292e?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://leetcode.com/u/Adarshx_4232/"><img src="https://img.shields.io/badge/LeetCode-Adarshx__4232-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-</p>
+**A Civic Intelligence & Urban Monitoring Platform**
+
+A deployed full-stack application connecting citizens with their urban environment through geospatial civic issue reporting, community event discovery and city-level monitoring.
+
+**Key features**
+
+- Interactive civic maps using Leaflet and OpenStreetMap.
+- Location-based civic reports and nearby event discovery.
+- Civic issue submission, confirmation and dispute workflows.
+- JWT authentication and protected user profiles.
+- City monitoring interface and AQI data integration.
+- Responsive interface with light and dark themes.
+
+**Technology stack**
+
+`React 19` · `Vite` · `Node.js` · `Express` · `MongoDB` · `Leaflet` · `JWT` · `Open-Meteo`
+
+**Status:** Deployed
+
+[![Live Demo](https://img.shields.io/badge/View_Live_Project-0B1020?style=for-the-badge&logo=vercel&logoColor=38BDF8)](https://urbanpulse-eta.vercel.app/)
+[![Source Code](https://img.shields.io/badge/View_Source_Code-0B1020?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/codeWithAdarsh14/UrbanPulse)
+
+## 04 / GITHUB STATISTICS
 
 <div align="center">
 
-*Learning continuously · Building consistently · Improving every day*
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=codeWithAdarsh14&show_icons=true&hide_border=true&bg_color=0B1020&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=codeWithAdarsh14&layout=compact&hide_border=true&bg_color=0B1020&title_color=38BDF8&text_color=CBD5E1" />
+
+</div>
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=codeWithAdarsh14&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+
+</div>
+
+## 05 / CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=codeWithAdarsh14&bg_color=0B1020&color=CBD5E1&line=38BDF8&point=38BDF8&area=true&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+### BUILDING · LEARNING · ITERATING
+
+**Turning ideas into practical software.**
 
 </div>

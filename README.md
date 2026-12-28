@@ -228,7 +228,7 @@ Development and operations information is often spread across separate tools. De
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=codeWithAdarsh14&background=0D1117&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=CBD5E1&dates=CBD5E1&stroke=1E293B&card_width=500" width="500" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com/?user=codeWithAdarsh14&v=2&background=0D1117&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=CBD5E1&dates=CBD5E1&stroke=1E293B&card_width=500" width="500" alt="GitHub contribution streak">
 </p>
 
 <br>

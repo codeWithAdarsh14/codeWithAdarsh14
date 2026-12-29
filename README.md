@@ -214,6 +214,18 @@ Development and operations information is often spread across separate tools. De
 
 <br>
 
+## CONTRIBUTION ACTIVITY
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=codeWithAdarsh14&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Contribution Activity Graph"
+  />
+</p>
+
+<br>
+
 ---
 
 <h2 align="center">BUILDING · LEARNING · ITERATING</h2>
